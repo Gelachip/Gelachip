@@ -16,3 +16,10 @@ Here are some ideas to get you started:
 -->
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+<picture>
+  <img 
+    alt="Java"
+    src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"
+  />
+</picture>
