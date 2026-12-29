@@ -3,6 +3,9 @@
 I'm a Software Engineering MSc graduate based in Northern Ireland who enjoys building applications, solving problems, and exploring new technologies. I particularly enjoy creating projects inspired by my own interests and everyday challenges.
 
 I am currently focused on improving my Data Structures, Algorithms, and Big O notation, while deepening my knowledge of Software Development fundamentals to become a more confident and well-rounded developer.
+
+---
+
 <!--
 **Gelachip/Gelachip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -18,22 +21,26 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-##About Me
+## About Me
 - Interested in full-stack software development
 - Currently strengthening my Java and programming fundamentals and technical skills.
 - Building personal projects and exploring homelab technologies.
 - Open to graduate and junior technology opportunities.
 - Enjoy gaming and exploring new technologies
 
-##Currently working on
+---
+
+## Currently working on
 **Tournament Platform ** - A web application for creating and managing custom game tournaments
 - **Personal Study Tracker** - An application for organising study sessions and tracking learning progress
 
-##Currently Learning
+## Currently Learning
 - Data Structures and Algorithms
 - Homelabbing and self-hosting
 
-##Technical Skills
+---
+
+## Technical Skills
 
 <picture>
   <img 
@@ -59,6 +66,8 @@ Here are some ideas to get you started:
   src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" 
   />
 </picture>
+
+---
 
 ## My 2027 Goals
 - [ ] Complete my tournament management platform
