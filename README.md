@@ -94,6 +94,7 @@ Here are some ideas to get you started:
 
 ## Currently Learning
 - Data Structures and Algorithms
+- System design and reasoning
 - Time and Space Complexity (Big O Notation)
 - Object-Oriented Programming and Design Principles
 - Software Architecture and Design Patterns
